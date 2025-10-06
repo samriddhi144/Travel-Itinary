@@ -25,10 +25,10 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
 
       >
-      <Toaster position=""/>
-        <Navbar/>
+        <Toaster position="top-right" />
+        <Navbar />
         {children}
-        
+
       </body>
     </html>
   );

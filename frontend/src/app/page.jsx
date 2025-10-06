@@ -1,238 +1,127 @@
-import React from 'react'
-import MyButton from '../components/MyButton';
-import Card from '@/components/Card';
+'use client';
+import React from 'react';
+import Link from 'next/link';
+import { IconMap2, IconCalendarEvent, IconUser } from '@tabler/icons-react';
 
-
-const Home = () => {
+const HomePage = () => {
   return (
-    <div>
-      <h1 className='text-4xl font-bold text-center mt-5'> Welcome to Home Page</h1>
-      <p style={{ color: 'red', fontSize: 40 }}>using inline CSS in JSX</p>
-      <section className="text-gray-600 body-font">
-        <div className="container px-5 py-24 mx-auto">
-          <div className="flex flex-wrap -m-4">
-            <div className="p-4 md:w-1/3">
-              <div className="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden">
-                <img
-                  className="lg:h-48 md:h-36 w-full object-cover object-center"
-                  src="https://dummyimage.com/720x400"
-                  alt="blog"
-                />
-                <div className="p-6">
-                  <h2 className="tracking-widest text-xs title-font font-medium text-gray-400 mb-1">
-                    CATEGORY
-                  </h2>
-                  <h1 className="title-font text-lg font-medium text-gray-900 mb-3">
-                    The Catalyzer
-                  </h1>
-                  <p className="leading-relaxed mb-3">
-                    Photo booth fam kinfolk cold-pressed sriracha leggings jianbing
-                    microdosing tousled waistcoat.
-                  </p>
-                  <div className="flex items-center flex-wrap ">
-                    <a className="text-indigo-500 inline-flex items-center md:mb-2 lg:mb-0">
-                      Learn More
-                      <svg
-                        className="w-4 h-4 ml-2"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      >
-                        <path d="M5 12h14" />
-                        <path d="M12 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                    <span className="text-gray-400 mr-3 inline-flex items-center lg:ml-auto md:ml-0 ml-auto leading-none text-sm pr-3 py-1 border-r-2 border-gray-200">
-                      <svg
-                        className="w-4 h-4 mr-1"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        viewBox="0 0 24 24"
-                      >
-                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-                        <circle cx={12} cy={12} r={3} />
-                      </svg>
-                      1.2K
-                    </span>
-                    <span className="text-gray-400 inline-flex items-center leading-none text-sm">
-                      <svg
-                        className="w-4 h-4 mr-1"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        viewBox="0 0 24 24"
-                      >
-                        <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
-                      </svg>
-                      6
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="p-4 md:w-1/3">
-              <div className="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden">
-                <img
-                  className="lg:h-48 md:h-36 w-full object-cover object-center"
-                  src="https://dummyimage.com/721x401"
-                  alt="blog"
-                />
-                <div className="p-6">
-                  <h2 className="tracking-widest text-xs title-font font-medium text-gray-400 mb-1">
-                    CATEGORY
-                  </h2>
-                  <h1 className="title-font text-lg font-medium text-gray-900 mb-3">
-                    The 400 Blows
-                  </h1>
-                  <p className="leading-relaxed mb-3">
-                    Photo booth fam kinfolk cold-pressed sriracha leggings jianbing
-                    microdosing tousled waistcoat.
-                  </p>
-                  <div className="flex items-center flex-wrap">
-                    <a className="text-indigo-500 inline-flex items-center md:mb-2 lg:mb-0">
-                      Learn More
-                      <svg
-                        className="w-4 h-4 ml-2"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      >
-                        <path d="M5 12h14" />
-                        <path d="M12 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                    <span className="text-gray-400 mr-3 inline-flex items-center lg:ml-auto md:ml-0 ml-auto leading-none text-sm pr-3 py-1 border-r-2 border-gray-200">
-                      <svg
-                        className="w-4 h-4 mr-1"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        viewBox="0 0 24 24"
-                      >
-                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-                        <circle cx={12} cy={12} r={3} />
-                      </svg>
-                      1.2K
-                    </span>
-                    <span className="text-gray-400 inline-flex items-center leading-none text-sm">
-                      <svg
-                        className="w-4 h-4 mr-1"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        viewBox="0 0 24 24"
-                      >
-                        <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
-                      </svg>
-                      6
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="p-4 md:w-1/3">
-              <div className="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden">
-                <img
-                  className="lg:h-48 md:h-36 w-full object-cover object-center"
-                  src="https://dummyimage.com/722x402"
-                  alt="blog"
-                />
-                <div className="p-6">
-                  <h2 className="tracking-widest text-xs title-font font-medium text-gray-400 mb-1">
-                    CATEGORY
-                  </h2>
-                  <h1 className="title-font text-lg font-medium text-gray-900 mb-3">
-                    Shooting Stars
-                  </h1>
-                  <p className="leading-relaxed mb-3">
-                    Photo booth fam kinfolk cold-pressed sriracha leggings jianbing
-                    microdosing tousled waistcoat.
-                  </p>
-                  <div className="flex items-center flex-wrap ">
-                    <a className="text-indigo-500 inline-flex items-center md:mb-2 lg:mb-0">
-                      Learn More
-                      <svg
-                        className="w-4 h-4 ml-2"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      >
-                        <path d="M5 12h14" />
-                        <path d="M12 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                    <span className="text-gray-400 mr-3 inline-flex items-center lg:ml-auto md:ml-0 ml-auto leading-none text-sm pr-3 py-1 border-r-2 border-gray-200">
-                      <svg
-                        className="w-4 h-4 mr-1"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        viewBox="0 0 24 24"
-                      >
-                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-                        <circle cx={12} cy={12} r={3} />
-                      </svg>
-                      1.2K
-                    </span>
-                    <span className="text-gray-400 inline-flex items-center leading-none text-sm">
-                      <svg
-                        className="w-4 h-4 mr-1"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        viewBox="0 0 24 24"
-                      >
-                        <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
-                      </svg>
-                      6
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
+    <div className="min-h-screen bg-gradient-to-br from-pink-50 via-purple-50 to-blue-50 flex flex-col relative overflow-hidden">
+
+      {/* Hero Section */}
+      <section className="flex flex-col items-center justify-center text-center py-32 px-6 relative">
+        <div className="max-w-3xl animate-fade-in-up">
+          <h1 className="text-5xl md:text-6xl font-extrabold text-pink-600 mb-6 drop-shadow-lg">
+            Welcome to Travel Buddy! ✈️
+          </h1>
+          <p className="text-gray-700 text-lg md:text-xl mb-10 leading-relaxed animate-fade-in-up animate-delay-200">
+            Plan your perfect trips, track your destinations, and explore new adventures — all in one cozy, intuitive interface!
+          </p>
+          <Link 
+            href="/create-itinerary" 
+            className="inline-block bg-pink-500 text-white px-10 py-4 rounded-3xl font-semibold shadow-xl hover:bg-pink-600 hover:shadow-2xl transition-transform duration-300 transform hover:-translate-y-2 hover:scale-105"
+          >
+            Create Itinerary
+          </Link>
+        </div>
+
+        {/* Decorative Floating Circles */}
+        <div className="absolute -top-16 -left-16 w-32 h-32 bg-pink-200 rounded-full opacity-30 animate-pulse-slow"></div>
+        <div className="absolute -bottom-16 -right-16 w-48 h-48 bg-purple-200 rounded-full opacity-30 animate-pulse-slow"></div>
+      </section>
+
+      {/* Features Section */}
+      <section className="py-24 px-6">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 text-center">
+          
+          <div className="bg-white/90 backdrop-blur-md rounded-3xl p-10 shadow-2xl border border-pink-100 hover:scale-105 transform transition-all duration-500 hover:shadow-3xl animate-fade-in-up animate-delay-200">
+            <IconMap2 className="w-14 h-14 mx-auto text-pink-500 mb-5" />
+            <h3 className="text-2xl font-bold text-pink-600 mb-3">Explore Destinations</h3>
+            <p className="text-gray-600 leading-relaxed">
+              Discover amazing places and plan your trip effortlessly with our intuitive interface.
+            </p>
           </div>
+
+          <div className="bg-white/90 backdrop-blur-md rounded-3xl p-10 shadow-2xl border border-purple-100 hover:scale-105 transform transition-all duration-500 hover:shadow-3xl animate-fade-in-up animate-delay-400">
+            <IconCalendarEvent className="w-14 h-14 mx-auto text-purple-500 mb-5" />
+            <h3 className="text-2xl font-bold text-purple-600 mb-3">Plan Your Schedule</h3>
+            <p className="text-gray-600 leading-relaxed">
+              Organize your travel days, activities, and notes with a cute pastel calendar layout.
+            </p>
+          </div>
+
+          <div className="bg-white/90 backdrop-blur-md rounded-3xl p-10 shadow-2xl border border-blue-100 hover:scale-105 transform transition-all duration-500 hover:shadow-3xl animate-fade-in-up animate-delay-600">
+            <IconUser className="w-14 h-14 mx-auto text-blue-500 mb-5" />
+            <h3 className="text-2xl font-bold text-blue-600 mb-3">Manage Profiles</h3>
+            <p className="text-gray-600 leading-relaxed">
+              Keep track of your itineraries and preferences in one cozy, easy-to-use dashboard.
+            </p>
+          </div>
+
         </div>
       </section>
 
-      <MyButton>submit</MyButton>
-      <MyButton>Delete</MyButton>
-      <MyButton>Cancel</MyButton>
-      <MyButton>Proceed</MyButton>
+      {/* CTA Section */}
+      <section className="mx-6 mb-32 relative">
+        <div className="bg-white/90 backdrop-blur-md rounded-3xl shadow-2xl border border-pink-100 p-12 text-center max-w-2xl mx-auto hover:shadow-3xl transition-all duration-500 animate-fade-in-up animate-delay-800">
+          <h2 className="text-3xl md:text-4xl font-bold text-pink-500 mb-5 drop-shadow-sm">
+            Ready to start your adventure? 🌸
+          </h2>
+          <p className="text-gray-700 mb-8 text-lg leading-relaxed">
+            Join now and create your first itinerary with just a few clicks!
+          </p>
+          <Link 
+            href="/signup" 
+            className="inline-block bg-pink-500 text-white px-10 py-4 rounded-3xl font-semibold shadow-xl hover:bg-pink-600 hover:shadow-2xl transition-transform duration-300 transform hover:-translate-y-2 hover:scale-105"
+          >
+            Sign Up Now
+          </Link>
+        </div>
 
-      <div className='gird grid-cols-4 gap-4'>
-        <Card
-          title={"hp laptop"}
-          desc={"this is a great laptop for programming and gaming"}
-          btnText={"add to cart"}
-          imgUrl="https://images.unsplash.com/photo-1542393545-10f5cde2c810?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjN8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D"
-        />
-      </div>
+        {/* Floating Stars */}
+        <div className="absolute top-10 left-1/4 w-6 h-6 bg-yellow-300 rounded-full opacity-70 animate-bounce-slow"></div>
+        <div className="absolute bottom-10 right-1/3 w-8 h-8 bg-yellow-200 rounded-full opacity-70 animate-bounce-slow"></div>
+        <div className="absolute top-1/3 right-1/4 w-4 h-4 bg-pink-300 rounded-full opacity-60 animate-bounce-slower"></div>
+      </section>
+
+      {/* Custom Animations in Tailwind */}
+      <style jsx>{`
+        @keyframes fade-in-up {
+          0% { opacity: 0; transform: translateY(20px); }
+          100% { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up { animation: fade-in-up 1s ease-out forwards; }
+        .animate-delay-200 { animation-delay: 0.2s; }
+        .animate-delay-400 { animation-delay: 0.4s; }
+        .animate-delay-600 { animation-delay: 0.6s; }
+        .animate-delay-800 { animation-delay: 0.8s; }
+
+        @keyframes pulse-slow {
+          0%, 100% { opacity: 0.3; transform: scale(1); }
+          50% { opacity: 0.6; transform: scale(1.1); }
+        }
+        .animate-pulse-slow { animation: pulse-slow 4s infinite ease-in-out; }
+
+        @keyframes bounce-slow {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-15px); }
+        }
+        .animate-bounce-slow { animation: bounce-slow 3s infinite ease-in-out; }
+
+        @keyframes bounce-slower {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-8px); }
+        }
+        .animate-bounce-slower { animation: bounce-slower 4s infinite ease-in-out; }
+      `}</style>
 
     </div>
+  );
+};
 
-  )
-}
+export default HomePage;
 
-export default Home;
+
+
+
+
+

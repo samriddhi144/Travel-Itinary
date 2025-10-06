@@ -1,7 +1,7 @@
 const express = require('express');
 const app = express();
 const userrouter = require('./routers/userrouter');
-//const productrouter = require('./routers/productrouter');
+const itineraryRouter = require('./routers/itineraryrouter');
 const cors = require('cors');
 
 const port = 5000;
@@ -18,7 +18,7 @@ app.use(cors({
 }));
 app.use (express.json());
 app.use('/user',userrouter);
-//app.use('/product',productrouter);
+app.use('/itinerary',itineraryRouter);
 
 // endpoint
 app.get('/', (req, res) => {
